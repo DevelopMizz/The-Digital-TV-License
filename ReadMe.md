@@ -27,9 +27,9 @@ This proposal recomends 3 actions.
 - Regulation would need to require digital broadcasters of live TV to support the license.
 
 ### Why a household levy is not neccasery.
-With fee evasion bloacked the BBC will be able to redirect funds from the enforcement activites and will receive the money due under the license fee. This both increases income and cuts long term expenditure.
+With fee evasion bloacked the BBC will be able to redirect funds from enforcement activites and will receive the money due under the license fee. This both increases income and cuts long term expenditure.
 
-Litigation cost will also decrease as the TV licensing will only have to prosecute for willful evasion through ofline-license sharing. An attack where a license uses a offline license to activate multiple TVs across multiple households. However, the attack is legaliy risky for the licensee as they risk being detected if the TVs are ever connected to the internet, even if done after license expiry.
+Litigation cost will also decrease as the TV licensing will only have to prosecute for willful evasion through ofline-license sharing. An attack where a license uses an offline license to activate multiple TVs across multiple households. However, the attack is legaliy risky for the licensee as they risk being detected if the TVs are ever connected to the internet, even if done after license expiry.
 
 ## The Technical details
 ### Outline
