@@ -8,6 +8,8 @@
 ### The problem statement 
 TV Licensing spend millions of pounds on enforcement because the TV licence is not digitally tied to the licensee's ability to watch live TV. It is also, therefore, not always possible to prove evasion, which allows consumption without a mechanism for prosecution where appropriate. 
 
+This has led to a fatally flawed household levy proposal that places an additional minimum liability of £100–£150 a year on exactly the people who can't afford it, and who are therefore currently opted out. Further, those who can't afford the fee are also unlikely to be able to afford a TV or internet streaming service in the first place, meaning that even with government assistance they are paying for a BBC they cannot use.
+
 ### Main goals
 This proposal recommends 4 actions.
 1) Establish digital TV Licensing infrastructure.
