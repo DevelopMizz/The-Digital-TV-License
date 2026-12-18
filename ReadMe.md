@@ -5,11 +5,15 @@
 | 1.0.0.0          | 2026-December-17th |
 
 ## Executive summary
+### The problem statement 
+TV Licensing spend millions of pounds on enforcement because the TV licence is not digitally tied to the licensee's ability to watch live TV. It is also, therefore, not always possible to prove evasion, which allows consumption without a mechanism for prosecution where appropriate. 
+
 ### Main goals
-This proposal recommends 3 actions.
+This proposal recommends 4 actions.
 1) Establish digital TV Licensing infrastructure.
 2) Introduce a legal requirement for TVs sold in the UK to require a digital TV licence before enabling Live TV features.
-3) Revoke the household levy proposal.
+3) Introduce a legal requirement for digital broadcasters of live TV to require a digital TV licence.
+4) Revoke the household levy proposal.
 
 ### Benefits.
 - It reduces the need for enforcement action because without a TV licence, live TV will not work. This saves the BBC money on enforcement and makes fee evasion near impossible.
