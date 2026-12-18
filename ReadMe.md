@@ -42,7 +42,7 @@ Litigation costs will also decrease as TV Licensing will only have to prosecute 
 This proposal recommends the instantiation of an OAuth-based authentication system that issues a JWT (JSON Web Token) style token. This cryptographically signed token acts as a digital licence allowing a TV to verify that it is activated with a valid TV licence, with only periodic communication with TV Licensing servers. 
 
 ### Internet issued licences
-Issuance can occur over the internet following an OAuth login to a TV Licensing account with a valid licence, where TVs are connected to the internet. Where a TV is activated with an internet licence, it should check with TV Licensing every 2 weeks to ensure the licence wasn't cancelled after issuance. If the licensee requests a cancellation, the cancellation should become effective no sooner than the end of the 2-week window, and preferably at the start of the next calendar month.
+Issuance can occur over the internet following an OAuth login to a TV Licensing account with a valid licence, where TVs are connected to the internet. When a TV is activated with an internet licence, it should check with TV Licensing every 2 weeks to ensure the licence wasn't cancelled after issuance. If the licensee requests a cancellation, the cancellation should become effective no sooner than the end of the 2-week window, and preferably at the start of the next calendar month.
 
 Below is the TV Licensing flow.
 [Figure 1]
@@ -72,7 +72,7 @@ Where TVs are not connected to the internet, the licensee can generate a licence
 
 As an anti-piracy protection the licence holder will not be permitted to cancel their TV licence within the validity period of the licence file and must prepay for the validity period. The licensee may select a validity period between 1 month and 1 year so they can decide between convenience and the ability to cancel. The licence shall contain the GUID of the licensee's TV Licensing account, so that if it is used to activate multiple TVs across different households those TVs can report back to TV Licensing where they are later connected to the internet. This creates a prosecution risk for anyone unlawfully sharing an offline licence. If multiple TVs report simultaneous use of the same offline licence, both the licensee and consuming households are identifiable.  
 
-The TV should record the `licence` GUID, `licensee` GUID, and the licence `Expiry` date. This is to prevent the TV's datetime being used to permit reactivation with an expired licence. Implementers are also advised to consider how they might send a datetime signal from television broadcasters that can be used to validate the TV's internal datetime clock. Further, the TV can use the licence `Issued_At` time as a base, and count elapsed usage time + standby time as hardware support permits. This means it will eventually know that the licence must have expired even if the user tampers with the TV's clock.
+The TV should record the `licence` GUID, `licensee` GUID, and the licence `Expiry` date. This is to prevent the TV's datetime being used to permit reactivation with an expired licence. Implementers are also advised to consider how they might send a datetime signal through television broadcasts that can be used to validate the TV's internal datetime clock. Further, the TV can use the licence `Issued_At` time as a base, and count elapsed usage time + standby time as hardware support permits. This means it will eventually know that the licence must have expired even if the user tampers with the TV's clock.
 
 ### The token format
 Below is an example token/licence. 
@@ -100,12 +100,12 @@ The signature is not cryptographically valid but demonstrates what a JWT-based l
 **Implementers MUST not accept alg=None**
 ### TV Firmware checks
 #### Online
-For the Online TV licence checks, the TV checks the `licence.licence`, `licence.Issued_At`, `licence.Expiry`, and `Signature.Signature` fields when it powers on or wakes from sleep. If they do not match the expected values or are invalid, the TV initiates the licensing flow (Figure 1).
+For the Online TV licence, the TV checks the `licence.licence`, `licence.Issued_At`, `licence.Expiry`, and `Signature.Signature` fields when it powers on or wakes from sleep. If they do not match the expected values or are invalid, the TV initiates the licensing flow (Figure 1).
 
 Every 2 weeks the TV checks with TV Licensing using the `licence.licence` GUID to ensure the licence is not cancelled. If the licence is cancelled the TV initiates the licensing flow (Figure 1).
 
 #### Offline
-For the Offline TV licence checks, the TV checks the `licence.licence`, `licence.Issued_At`, `licence.Expiry`, and `Signature.Signature` fields when it powers on or wakes from sleep. If they do not match the expected values or are invalid, the TV prompts the user to reactivate.
+For the Offline TV licence, the TV checks the `licence.licence`, `licence.Issued_At`, `licence.Expiry`, and `Signature.Signature` fields when it powers on or wakes from sleep. If they do not match the expected values or are invalid, the TV prompts the user to reactivate.
 
 Where a broadcast is being received with current datetime metadata, the TV should use this to validate its internal clock. If the internal clock is found to be inconsistent with multiple broadcasts the TV prompts the user to reactivate.
 
